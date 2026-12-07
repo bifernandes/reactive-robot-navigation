@@ -1,0 +1,5 @@
+../Application/telemetry/timing_telemetry.c:32:6:timing_telemetry_init	1
+../Application/telemetry/timing_telemetry.c:51:6:timing_telemetry_record_loop_entry	4
+../Application/telemetry/timing_telemetry.c:87:6:timing_telemetry_record_compute_start	1
+../Application/telemetry/timing_telemetry.c:96:6:timing_telemetry_record_compute_end	3
+../Application/telemetry/timing_telemetry.c:124:6:timing_telemetry_sample	3

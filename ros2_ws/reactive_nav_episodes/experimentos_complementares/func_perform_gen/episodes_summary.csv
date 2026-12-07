@@ -1,0 +1,12 @@
+episode_id,mode,world,outcome,failure_reason,collision_occurred,time_to_spawn_sec,time_to_controller_start_sec,mission_duration_sec,straight_line_distance_m,path_length_m,path_efficiency,avg_linear_vel_mps,avg_angular_vel_radps,goal_tolerance_m,final_distance_to_goal_m
+hil_none_obstacles_1795277710,hil,none_obstacles,SUCCESS,,false,0.0200,11.3110,28.6000,16.0000,15.4501,1.0356,0.9853,0.0035,0.6000,0.5523
+hil_static_bar_wall_1795277809,hil,static_bar_wall,SUCCESS,,false,0.6860,11.4940,48.0000,16.0000,25.8306,0.6194,0.7332,0.2346,0.6000,0.5991
+hil_static_box_right_1795277903,hil,static_box_right,SUCCESS,,false,0.7400,11.0630,38.8000,16.0000,19.9108,0.8036,0.7464,0.1916,0.6000,0.5992
+hil_static_corridor_1795277992,hil,static_corridor,SUCCESS,,false,0.0200,11.1230,33.8000,16.0000,15.9436,1.0035,0.7458,0.2558,0.6000,0.5824
+hil_static_cylinder_left_1795278067,hil,static_cylinder_left,SUCCESS,,false,0.6380,13.6140,38.8010,16.0000,18.7468,0.8535,0.7795,0.1663,0.6000,0.5980
+hil_static_gnron_1795278140,hil,static_gnron,FAILURE,STUCK,false,0.0200,14.0180,44.6000,16.0000,15.2770,1.0473,0.4873,0.3560,0.6000,0.9805
+hil_static_local_min_u_1795278225,hil,static_local_min_u,FAILURE,STUCK,false,0.0200,13.1880,45.2000,16.0000,13.6612,1.1712,0.4031,0.4133,0.6000,4.5777
+hil_static_obstacles_1795278366,hil,static_obstacles,SUCCESS,,false,0.5040,13.5380,47.9000,16.0000,22.5570,0.7093,0.6817,0.2388,0.6000,0.5977
+hil_static_wall_left_1795278463,hil,static_wall_left,SUCCESS,,false,0.0200,12.4660,30.3000,16.0000,16.3757,0.9771,0.9398,0.0954,0.6000,0.5834
+hil_static_wall_local_min_1795278548,hil,static_wall_local_min,INCOMPLETE,NODE_SHUTDOWN,false,0.0200,10.4440,55.9100,16.0000,9.9003,1.6161,0.2127,0.4179,0.6000,9.2661
+hil_static_wall_right_1795278635,hil,static_wall_right,SUCCESS,,false,0.3690,12.3180,29.3010,16.0000,16.0864,0.9946,0.9775,0.0742,0.6000,0.5821

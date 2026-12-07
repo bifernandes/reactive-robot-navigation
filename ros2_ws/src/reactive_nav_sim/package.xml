@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>reactive_nav_sim</name>
+  <version>0.0.0</version>
+  <description>
+    Simulacao do husky no gazebo para os experimentos SIL/HIL do
+    apf_controller: sobe o mundo (gazebo), o robo (husky a200 via
+    clearpath_gz), o objetivo global do cenario escolhido e os bridges de
+    verdade-absoluta usados so pra avaliacao. Escolhe mode:=sil ou
+    mode:=hil ao incluir reactive_nav.launch.py.
+  </description>
+  <maintainer email="bi.fernandes@live.com">bianca</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+  <exec_depend>ros_gz_sim</exec_depend>
+  <exec_depend>ros_gz_bridge</exec_depend>
+  <exec_depend>clearpath_gz</exec_depend>
+  <exec_depend>clearpath_config</exec_depend>
+  <exec_depend>clearpath_generator_common</exec_depend>
+  <exec_depend>clearpath_generator_gz</exec_depend>
+
+  <exec_depend>reactive_nav</exec_depend>
+  <exec_depend>reactive_nav_monitor</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

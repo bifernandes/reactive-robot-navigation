@@ -1,0 +1,4 @@
+../Application/telemetry/resource_telemetry.c:33:6:vConfigureTimerForRunTimeStats	4	static
+../Application/telemetry/resource_telemetry.c:40:6:resource_telemetry_init	16	static
+../Application/telemetry/resource_telemetry.c:56:13:update_stack_min	24	static
+../Application/telemetry/resource_telemetry.c:70:6:resource_telemetry_sample	72	static

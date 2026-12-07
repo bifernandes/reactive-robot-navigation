@@ -1,0 +1,8 @@
+../Application/communication/communication_task.c:95:13:sensor_frame_callback	4
+../Application/communication/communication_task.c:126:13:comm_ping_callback	2
+../Application/communication/communication_task.c:139:13:init_sensor_frame_static	1
+../Application/communication/communication_task.c:157:13:microros_destroy_entities	1
+../Application/communication/communication_task.c:170:13:microros_create_entities	13
+../Application/communication/communication_task.c:317:13:publish_control_result	3
+../Application/communication/communication_task.c:346:13:publish_resource_usage	2
+../Application/communication/communication_task.c:363:6:communication_task_run	14

@@ -1,0 +1,11 @@
+episode_id,mode,world,outcome,failure_reason,collision_occurred,time_to_spawn_sec,time_to_controller_start_sec,mission_duration_sec,straight_line_distance_m,path_length_m,path_efficiency,avg_linear_vel_mps,avg_angular_vel_radps,goal_tolerance_m,final_distance_to_goal_m
+hil_static_obstacles_1795276701,hil,static_obstacles,SUCCESS,,false,0.5620,12.8050,47.5000,16.0000,22.4649,0.7122,0.6659,0.2448,0.6000,0.5988
+hil_static_obstacles_1795276829,hil,static_obstacles,SUCCESS,,false,0.3110,11.5650,46.8000,16.0000,22.3980,0.7144,0.6754,0.2408,0.6000,0.5980
+hil_static_obstacles_1795276938,hil,static_obstacles,SUCCESS,,false,0.0200,10.8420,45.3000,16.0000,22.6019,0.7079,0.6895,0.2402,0.6000,0.5999
+hil_static_obstacles_1795277013,hil,static_obstacles,SUCCESS,,false,0.3980,13.7350,48.5000,16.0000,22.5990,0.7080,0.6676,0.2444,0.6000,0.5988
+hil_static_obstacles_1795277096,hil,static_obstacles,SUCCESS,,false,0.4780,13.0610,76.7010,16.0000,22.7887,0.7021,0.6732,0.2464,0.6000,0.5975
+hil_static_obstacles_1795277222,hil,static_obstacles,SUCCESS,,false,0.0200,11.0600,48.2000,16.0000,22.5158,0.7106,0.6974,0.2254,0.6000,0.5973
+hil_static_obstacles_1795277315,hil,static_obstacles,SUCCESS,,false,0.9190,11.4020,47.6000,16.0000,22.7491,0.7033,0.6791,0.2401,0.6000,0.5987
+hil_static_obstacles_1795277404,hil,static_obstacles,SUCCESS,,false,0.2010,11.1810,46.0000,16.0000,22.3724,0.7152,0.6713,0.2424,0.6000,0.5991
+hil_static_obstacles_1795277486,hil,static_obstacles,SUCCESS,,false,0.0200,10.7430,46.1000,16.0000,22.7070,0.7046,0.6621,0.2466,0.6000,0.5975
+hil_static_obstacles_1795277567,hil,static_obstacles,SUCCESS,,false,0.8140,11.2640,47.1000,16.0000,22.3598,0.7156,0.6713,0.2430,0.6000,0.5978

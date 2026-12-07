@@ -1,0 +1,5 @@
+- ros_topic_name: "/reactive_nav_sim/ground_truth/robot_pose"
+  gz_topic_name: "/model/a200_0000/robot/pose"
+  ros_type_name: "tf2_msgs/msg/TFMessage"
+  gz_type_name: "gz.msgs.Pose_V"
+  direction: GZ_TO_ROS

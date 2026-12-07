@@ -1,0 +1,8 @@
+../Application/apf/apf_core.c:27:7:attractive_potential	1
+../Application/apf/apf_core.c:34:11:attractive_force	1
+../Application/apf/apf_core.c:41:7:repulsive_potential	2
+../Application/apf/apf_core.c:54:11:repulsive_force	2
+../Application/apf/apf_core.c:70:7:total_repulsive_potential	2
+../Application/apf/apf_core.c:81:11:total_repulsive_force	2
+../Application/apf/apf_core.c:94:7:resultant_potential	1
+../Application/apf/apf_core.c:103:11:resultant_force	1

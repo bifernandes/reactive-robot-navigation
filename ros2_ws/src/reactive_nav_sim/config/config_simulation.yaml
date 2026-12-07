@@ -1,0 +1,25 @@
+robot_spawn_x: -8.0
+robot_spawn_y: 0.0
+robot_spawn_yaw: 0.0
+
+goal_global_x: 8.0
+goal_global_y: 0.0
+
+k_att: 1.5
+k_rep: 1.0
+d0: 1.5
+linear_gain: 0.5
+angular_gain: 0.25
+
+# Raio (m) de chegada ao objetivo usado pelos nos de monitoramento
+# (episode_monitor_node, ground_truth_validator), lido via o argumento
+# de launch 'goal_tolerance' em reactive_nav_monitor.launch.py.
+# Deliberadamente com uma folga em relacao ao AT_GOAL_THRESHOLD = 0.5f
+# definido em ros2_ws/src/reactive_nav/apf/apf_controller.h (e
+# replicado em firmware/stm32f411_reactive_nav/Application/apf/apf_controller.c),
+# que e' quem de fato zera a velocidade do robo ao chegar perto do
+# objetivo: o monitor mede a pose de verdade-absoluta do Gazebo a cada
+# ciclo de amostragem e sinaliza SUCCESS um pouco antes de o robo
+# fisicamente parar, sem exigir qualquer mudanca no firmware ou no
+# apf_controller.
+goal_tolerance: 0.6

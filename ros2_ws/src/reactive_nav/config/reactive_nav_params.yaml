@@ -1,0 +1,31 @@
+microcontroller:
+  ros__parameters:
+    serial_device: /dev/ttyUSB0
+    baudrate: 115200
+
+sensor_packer_node:
+  ros__parameters:
+    scan_topic: /a200_0000/sensors/lidar2d_0/scan
+    ground_truth_tf_topic: /reactive_nav_sim/ground_truth/robot_pose
+    ground_truth_frame: a200_0000/robot
+    goal_topic: /goal_pose
+    output_topic: /reactive_nav/sensor_frame
+    lidar_max_range: 5.0
+    max_sensor_age_sec: 0.5
+    publish_rate_hz: 20.0
+
+controller_node:
+  ros__parameters:
+    k_att: 1.5
+    k_rep: 10.0
+    d0: 5.0
+    linear_gain: 0.35
+    angular_gain: 0.6
+    # cmd_vel e publicado por um timer proprio do controller, na mesma
+    # cadencia do sensor_packer_node, para nao gerar comando mais
+    # rapido que a leitura sensorial que o sustenta.
+    control_frequency_hz: 20.0
+    # fail-safe: sem sensor_frame novo dentro desta janela, o controller
+    # publica cmd_vel zero equivalente, em SIL, ao watchdog que so
+    # existe no caminho HIL (stm32_cmd_vel_watchdog).
+    max_sensor_age_sec: 0.15

@@ -1,0 +1,130 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      Reference Frame: <Fixed Frame>
+      Plane: XY
+      Plane Cell Count: 20
+      Cell Size: 1
+      Offset:
+        X: 0
+        Y: 0
+        Z: 0
+      Color: 160; 160; 164
+    - Class: rviz_default_plugins/TF
+      Name: TF
+      Enabled: true
+      All Enabled: true
+      Show Names: false
+      Show Axes: true
+      Show Arrows: false
+    - Class: rviz_default_plugins/RobotModel
+      Name: RobotModel
+      Enabled: true
+      Description Topic:
+        Value: /a200_0000/robot_description
+      Visual Enabled: true
+      Collision Enabled: false
+    - Class: rviz_default_plugins/LaserScan
+      Name: LaserScan
+      Enabled: true
+      # o lidar do husky publica com qos sensor data (best effort), por
+      # isso o override abaixo -- sem ele o rviz assume reliable e nao
+      # mostra nada mesmo com o topico publicando normal
+      Topic:
+        Value: /a200_0000/sensors/lidar2d_0/scan
+        Depth: 5
+        Durability Policy: Volatile
+        History Policy: Keep Last
+        Reliability Policy: Best Effort
+      Size (m): 0.08
+      Color: 0; 0; 255
+      Style: Flat Squares
+      Decay Time: 0
+    - Class: rviz_default_plugins/Path
+      Name: GroundTruthTrajectory
+      Enabled: true
+      # trajetoria da pose exata do gazebo -- unica fonte de pose do
+      # robo usada neste projeto (nenhuma odometria, filtrada ou nao,
+      # e desenhada ou usada pelo controlador). amarelo.
+      Topic:
+        Value: /reactive_nav_monitor/ground_truth_trajectory
+      Color: 255; 255; 0
+      Line Style: Lines
+      Line Width: 0.05
+      Pose Style: None
+      Buffer Length: 1
+    - Class: rviz_default_plugins/Marker
+      Name: GoalMarker
+      Enabled: true
+      # cruz verde no objetivo global do cenario atual
+      Topic:
+        Value: /reactive_nav_monitor/goal_marker
+      Namespaces:
+        reactive_nav_goal: true
+    - Class: rviz_default_plugins/Marker
+      Name: GoalRelativeMarker
+      Enabled: true
+      # seta azul da posicao estimada do robo ate o objetivo -- so
+      # diagnostico visual, mesma relacao que o goal_relative_node calcula
+      Topic:
+        Value: /reactive_nav_monitor/goal_relative_marker
+      Namespaces:
+        reactive_nav_goal_relative: true
+    - Class: rviz_default_plugins/MarkerArray
+      Name: ObstacleZones
+      Enabled: true
+      # footprint (face que toca o grid) de cada obstaculo do mundo atual
+      # mais o contorno da zona de influencia repulsiva d0/k_rep -- so
+      # leitura/visualizacao, nunca influencia o controle do robo
+      Topic:
+        Value: /reactive_nav_monitor/obstacle_zones
+      Namespaces:
+        obstacle_footprint: true
+        obstacle_influence_zone: true
+        obstacle_influence_label: true
+  Enabled: true
+  Global Options:
+    Background Color: 48; 48; 48
+    # fixed frame tem que ser "world" (a raiz real da arvore de tf,
+    # sem nenhuma transformacao aplicada) e nao "odom" -- odom nasce na
+    # pose de spawn do robo, entao usar odom como fixed frame recentra
+    # o grid no robo em vez de ficar fixo no mundo do gazebo
+    Fixed Frame: world
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/SetGoal
+      # clique com essa ferramenta ("2D Goal Pose" na barra de cima)
+      # publica no frame fixo da tela (world, ver abaixo); o
+      # rviz_goal_bridge_node converte pra Pose2D e republica em
+      # /goal_pose, trocando o objetivo do robo em tempo de execucao
+      Topic:
+        Value: /goal_pose_clicked
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 25
+      Focal Point:
+        X: 0
+        Y: 0
+        Z: 0
+      Name: Current View
+      Pitch: 1.5698
+      Yaw: 3.14
+Window Geometry:
+  Height: 900
+  Width: 1400
+  X: 60
+  Y: 60

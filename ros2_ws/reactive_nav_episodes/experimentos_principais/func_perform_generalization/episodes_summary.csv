@@ -1,0 +1,5 @@
+﻿episode_id,mode,world,outcome,failure_reason,collision_occurred,time_to_spawn_sec,time_to_controller_start_sec,mission_duration_sec,straight_line_distance_m,path_length_m,path_efficiency,avg_linear_vel_mps,avg_angular_vel_radps,goal_tolerance_m,final_distance_to_goal_m
+hil_none_obstacles_1795219400,hil,none_obstacles,SUCCESS,,FALSE,0.2680,12.3720,28.6030,16.0000,15.4433,1.0360,0.9864,0.0038,0.6000,0.5591
+hil_static_bar_wall_1795219520,hil,static_bar_wall,SUCCESS,,FALSE,0.6060,12.5860,48.9000,16.0000,25.7031,0.6225,0.7313,0.2338,0.6000,0.5975
+hil_static_box_right_1795219612,hil,static_box_right,SUCCESS,,FALSE,0.0200,11.0820,39.7000,16.0000,19.9100,0.8036,0.7616,0.1879,0.6000,0.5974
+,,,,,,,,,,,,,,,
