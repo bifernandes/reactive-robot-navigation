@@ -40,7 +40,7 @@ e os testes com o robô físico.
 ## Arquitetura: Infraestrutura Unificada SIL/HIL
 
 <p align="center">
-<img src="./images/arq_infraestrutura.png" alt="Descrição da imagem" width="400">
+<img src="./images/arq_infraestrutura.png" alt="Descrição da imagem" width="">
 </p>
 
 A infraestrutura mantém comuns às duas configurações a simulação do robô e
@@ -52,7 +52,7 @@ trocar a estratégia de navegação sem alterar o restante da malha.
 
 ## Arquitetura: Navegação Reativa Orientada a Objetivos
 <p align="center">
-<img src="./images/arq_geral.png" alt="Descrição da imagem" width="400">
+<img src="./images/arq_geral.png" alt="Descrição da imagem" width="">
 </p>
 
 **Interfaces de comunicação principais:**
